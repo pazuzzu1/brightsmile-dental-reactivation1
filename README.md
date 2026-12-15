@@ -53,8 +53,14 @@ Booking confirmation POST webhook
 ## Repository contents
 
 ```text
-brightsmile-dental-reactivation/
+brightsmile-dental-reactivation1/
 ├── README.md
+├── screenshots/
+│   ├── workflow overview.png
+│   ├── patient identification.png
+│   ├── outreach.jpg
+│   ├── booking confirmation.jpg
+│   └── daily report.jpg
 └── workflows/
     └── BrightSmile_GitHub_Safe_Workflow.json
 ```
@@ -72,7 +78,22 @@ brightsmile-dental-reactivation/
 
 ## Screenshots
 
-Workflow overview and selected execution screenshots can be added here after review and redaction.
+### Workflow overview
+![Workflow overview](screenshots/workflow%20overview.png)
+
+### Patient identification
+![Patient identification](screenshots/patient%20identification.png)
+
+### Outreach
+![Outreach](screenshots/outreach.jpg)
+
+### Booking confirmation
+![Booking confirmation](screenshots/booking%20confirmation.jpg)
+
+### Daily report
+![Daily report](screenshots/daily%20report.jpg)
+
+All screenshots show the fictional demonstration data described above.
 
 ## Security and privacy
 
